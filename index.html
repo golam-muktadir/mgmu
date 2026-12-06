@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic profile, research, publications, fieldwork, and student research lab of Md. Golam Muktadir.">
+  <meta name="theme-color" content="#102b46">
+  <title>Md. Golam Muktadir | Academic & Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> Research • Geospatial Science • Environmental Systems</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to homepage"><span class="brand-mark">GM</span><span>MD GOLAM MUKTADIR<small>ACADEMIC • RESEARCH • FIELDWORK</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a>
+      <a href="#lab">Student Lab</a><a href="#fieldwork">Fieldwork</a><a href="#gallery">Gallery</a><a href="#contact" class="nav-contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> ACADEMIC & RESEARCH PROFILE</div>
+          <h1>Understanding our changing world through <em>geospatial science.</em></h1>
+          <p class="hero-lead" id="heroIntro">Connecting GIS, remote sensing, environmental systems, hydrogeology, and field-based research to understand places, processes, and people.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#research">Explore my research <span>↗</span></a><a class="btn btn-outline" id="cvButton" href="assets/Md_Golam_Muktadir_CV.pdf" target="_blank" rel="noopener">View curriculum vitae ↗</a></div>
+          <div class="hero-links" id="socialLinks"></div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-wrap"><img id="profilePhoto" src="assets/images/profile.jpg" alt="Portrait of Md. Golam Muktadir" onerror="this.src='assets/images/profile-placeholder.svg'"></div>
+          <div class="floating-note note-top"><span class="note-icon">⌖</span><span><b>Field-based</b><small>Research & discovery</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-icon">▦</span><span><b>Geospatial</b><small>Data • Maps • Models</small></span></div>
+          <div class="hero-orbit"></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / PROFILE</span></div>
+    </section>
+
+    <section class="stats-strip" id="quickStats"></section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / THE RESEARCHER</div>
+      <div class="section-heading"><h2>Curiosity grounded in <em>place.</em></h2><p id="aboutText"></p></div>
+      <div class="about-grid">
+        <div class="about-card about-main"><div class="card-symbol">◎</div><h3>Academic journey</h3><div id="educationList" class="timeline"></div></div>
+        <div class="about-card"><div class="card-symbol">⌁</div><h3>Research toolkit</h3><div id="skillsList" class="tag-cloud"></div></div>
+        <div class="about-card"><div class="card-symbol">↗</div><h3>Current position</h3><div id="positionCard"></div></div>
+      </div>
+    </section>
+
+    <section class="section research-section" id="research">
+      <div class="section-kicker">02 / RESEARCH DIRECTIONS</div>
+      <div class="section-heading"><h2>Questions worth <em>exploring.</em></h2><p>Interdisciplinary themes where spatial data, environmental processes, and human systems meet.</p></div>
+      <div class="research-grid" id="researchCards"></div>
+      <div class="research-banner"><div><span class="mini-label">RESEARCH PHILOSOPHY</span><h3>From field observations to spatial insight.</h3><p>Combining evidence from the ground with geospatial analysis, quantitative methods, and clear communication.</p></div><div class="banner-mark">⌖</div></div>
+    </section>
+
+    <section class="section publications-section" id="publications">
+      <div class="section-kicker">03 / SELECTED SCHOLARSHIP</div>
+      <div class="section-heading split-heading"><div><h2>Research & <em>publications.</em></h2><p>Selected peer-reviewed work and scholarly contributions.</p></div><a class="text-link" id="allPublicationsLink" href="#" target="_blank" rel="noopener">More on Google Scholar ↗</a></div>
+      <div class="publication-list" id="publicationList"></div>
+    </section>
+
+    <section class="section lab-section" id="lab">
+      <div class="section-kicker">04 / STUDENT RESEARCH COMMUNITY</div>
+      <div class="section-heading split-heading"><div><h2>Meet the <em>researchers.</em></h2><p id="labIntro">A growing community of undergraduate researchers, thesis students, and interns.</p></div><div class="lab-count"><b id="studentCount">20</b><span>PROFILE<br>SPACES</span></div></div>
+      <div class="lab-intro-panel"><div class="lab-emblem">⌘</div><div><span class="mini-label">THE LAB</span><h3 id="labName">Geospatial & Environmental Research Lab</h3><p>Student profiles can include a portrait, batch, thesis title, current position, research interests, and links to papers or projects. Replace the sample entries in <code>data.js</code> with your students' details.</p></div></div>
+      <div class="lab-controls"><input id="studentSearch" type="search" placeholder="Search student, topic, or batch…" aria-label="Search students"><select id="batchFilter" aria-label="Filter by batch"><option value="all">All batches</option></select></div>
+      <div class="student-grid" id="studentGrid"></div>
+    </section>
+
+    <section class="section field-section" id="fieldwork">
+      <div class="section-kicker">05 / OUT IN THE FIELD</div>
+      <div class="section-heading"><h2>Research beyond the <em>desk.</em></h2><p>Field campaigns, sampling, site visits, instrument deployment, community engagement, and the stories behind the data.</p></div>
+      <div class="field-grid" id="fieldworkGrid"></div>
+      <p class="edit-hint">Add as many field projects as you like in <code>data.js</code>. Each project can contain multiple photos, videos, captions, and source links.</p>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-kicker">06 / PERSONAL & PROFESSIONAL MOMENTS</div>
+      <div class="section-heading split-heading"><div><h2>A visual <em>journal.</em></h2><p>Field memories, academic events, travels, people, and moments worth keeping.</p></div><div class="gallery-filters" id="galleryFilters"></div></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-orb"></div><div class="section-kicker">07 / GET IN TOUCH</div>
+      <div class="contact-content"><div><h2>Let's connect, collaborate, <em>and explore.</em></h2><p>For research collaboration, student projects, academic exchange, or speaking invitations, feel free to get in touch.</p></div><div class="contact-details" id="contactDetails"></div></div>
+      <footer><span>© <span id="year"></span> Md. Golam Muktadir</span><span>Built for curiosity. Updated by research.</span><a href="#home">Back to top ↑</a></footer>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close image">×</button><button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button><figure><img id="lightboxImage" alt=""><figcaption id="lightboxCaption"></figcaption></figure><button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button></div>
+  <script src="data.js"></script><script src="script.js"></script>
+</body>
+</html>
